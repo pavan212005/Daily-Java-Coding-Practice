@@ -2,7 +2,7 @@ package array;
 
 public class MaxProductThreeValues {
 	public static void main(String[] args) {
-		int a[]= {2,7,1,      3,4};
+		int a[]= {2,7,1,3,4};
 		
 		
 		
